@@ -1,0 +1,16 @@
+[step4] 45 108
+[step4] 60 108
+[step4] 75 108
+[step4] 90 108
+[step4] 105 108
+
+==== STEP 4: HCC vs baseline (XGBoost, nominal 90%) ====
+coverage by season  [base -> HCC]  (overall ; worst-zone):
+   winter: 0.912->0.926   worst-zone 0.880->0.886
+   spring: 0.853->0.872   worst-zone 0.767->0.790
+   summer: 0.899->0.904   worst-zone 0.858->0.861
+   autumn: 0.914->0.924   worst-zone 0.880->0.887
+  cells base: sd=0.059  5th pct=0.789  frac<0.85=0.19
+  cells HCC: sd=0.048  5th pct=0.827  frac<0.85=0.11
+
+overall coverage: base 0.898 / HCC 0.911   mean width: base 4.84 / HCC 4.92
