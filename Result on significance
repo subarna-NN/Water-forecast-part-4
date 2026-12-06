@@ -1,0 +1,40 @@
+[step7] evaluating methods over weekly origins ...
+[step7] 40 108
+[step7] 50 108
+[step7] 60 108
+[step7] 70 108
+[step7] 80 108
+[step7] 90 108
+[step7] 100 108
+
+==== STEP 7: SIGNIFICANCE OF HCC+temp vs BASELINES (water, 77 weekly origins) ====
+     method  coverage  width  Winkler    UCE
+  Const+ToD     0.898   4.84     6.87 0.0424
+Recency+ToD     0.903   4.82     6.81 0.0389
+    ACI+ToD     0.907   5.07     6.92 0.0378
+   HCC+temp     0.917   5.11     6.75 0.0293
+
+strongest baseline by Winkler score: Recency+ToD
+
+--- interval (Winkler) score: HCC+temp improvement ---
+   baseline  Winkler_impr_pct Winkler_CI Winkler_p DMAs_won_W
+  Const+ToD               1.7  [0.5,3.2]  1.55e-04       7/10
+Recency+ToD               0.9 [-0.3,2.3]  1.16e-01       7/10
+    ACI+ToD               2.5  [1.5,3.7]  2.73e-08      10/10
+
+--- conditional under-coverage error (UCE): HCC+temp improvement ---
+   baseline  UCE_impr_pct      UCE_CI    UCE_p DMAs_won_C
+  Const+ToD          30.9 [19.8,40.1] 2.15e-10       8/10
+Recency+ToD          24.7 [11.1,37.1] 1.55e-07       6/10
+    ACI+ToD          22.6  [9.7,32.4] 1.62e-06       2/10
+
+==== headline metric: fraction of (zone x hour x season) cells with coverage < 0.85 ====
+point estimates: Const+ToD=0.191  Recency+ToD=0.174  ACI+ToD=0.142  HCC+temp=0.033
+   baseline  base_fail  hcc_fail  reduction_pp      CI_pp sig
+  Const+ToD      0.191     0.033          15.7 [8.9,17.2] yes
+Recency+ToD      0.174     0.033          14.1 [7.3,15.9] yes
+    ACI+ToD      0.142     0.033          10.8 [5.3,12.3] yes
+(reduction in percentage points of failing cells; CI excludes 0 => significant)
+
+--- whole-day joint: all-24 coverage 0.321 -> 0.899 (per-week Wilcoxon p=1.23e-14) ---
+[step7] saved sig_summary.csv, sig_tests.csv, sig_perorigin.csv
