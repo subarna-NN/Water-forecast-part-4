@@ -1,0 +1,17 @@
+[gef] 60 179
+[gef] 80 179
+[gef] 100 179
+[gef] 120 179
+[gef] 140 179
+[gef] 160 179
+
+==== STEP 6: GEFCom2012 electricity (20 zones) - generality ====
+     method   cov   width  spring  spring_worst  cell_sd  frac_fail
+  Const+ToD 0.892 26008.4   0.917         0.898    0.045      0.178
+Recency+ToD 0.896 25864.8   0.918         0.899    0.047      0.170
+    ACI+ToD 0.895 26617.9   0.920         0.900    0.044      0.145
+        HCC 0.903 26400.8   0.923         0.905    0.040      0.103
+   HCC+temp 0.919 28485.4   0.921         0.906    0.028      0.014
+
+whole-day coverage:  Const+ToD=0.468  HCC+temp=0.556  HCC+temp+joint=0.921
+[gef] saved gef_summary.csv, gef_percell.csv
