@@ -1,0 +1,24 @@
+[step5] main evaluation ...
+
+==== STEP 5: MAIN RESULTS (XGBoost, nominal 90%) ====
+     method   cov  width  spring  spring_worst  cell_sd  cell_5th  frac_fail
+  Const+ToD 0.898   4.84   0.853         0.767    0.059     0.789      0.191
+Recency+ToD 0.903   4.82   0.861         0.780    0.059     0.798      0.174
+    ACI+ToD 0.907   5.07   0.862         0.781    0.056     0.804      0.142
+        HCC 0.911   4.92   0.872         0.790    0.048     0.827      0.111
+   HCC+temp 0.917   5.11   0.901         0.856    0.034     0.857      0.033
+
+--- whole-day coverage ---
+         Const+ToD: 0.320
+          HCC+temp: 0.367
+    HCC+temp+joint: 0.898
+
+[step5] sensitivity (HCC+temp): vary sigma_T and tau ...
+  param  value   cov  width  frac_fail
+sigma_T    1.5 0.930   6.67      0.014
+sigma_T    3.0 0.917   5.11      0.033
+sigma_T    6.0 0.913   4.99      0.061
+sigma_T   12.0 0.912   4.95      0.090
+    tau   20.0 0.921   5.28      0.023
+    tau   40.0 0.917   5.11      0.033
+    tau   80.0 0.913   4.98      0.049
