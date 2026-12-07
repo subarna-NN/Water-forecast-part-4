@@ -74,7 +74,7 @@ way, so we report conditional coverage as a validated, significant
 | `Final diagnostic shift.py` | Water diagnostics: coverage by season, temperature band, whole-day, and per-cell failures. |
 | `Final method.py` | Final water method with temperature weighting, full comparison to baselines, and sensitivity tests. |
 | `Significance.py` | Statistical tests (Wilcoxon + block-bootstrap) proving the water improvements are significant. |
-| `gef loader.py` | Loads and prepares the GEFCom2012 electricity data (load and temperature). |
+| `gef_loader.py` | Loads and prepares the GEFCom2012 electricity data (load and temperature). |
 | `gef_make_fc.py` | Builds the XGBoost rolling forecasts for the 20 electricity zones. |
 | `Electricity_gef.py` | Runs the diagnostics, method, and validity check on the electricity data. |
-| `fc.main.npz` | Saved water XGBoost forecasts, used as input by the water scripts. |
+| `fc_main.npz` | Saved water XGBoost forecasts, used as input by the water scripts. |
